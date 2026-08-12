@@ -41,3 +41,24 @@ out/
 *.bak
 *.backup
 
+### OS ###
+.DS_Store
+Thumbs.db
+desktop.ini
+
+### Logs ###
+*.log
+logs/
+
+### Editor (Unix) ###
+*.swp
+*.swo
+*~
+
+### Kilo ###
+.kilo/
+
+### Env/secrets ###
+.env
+*.local
+
